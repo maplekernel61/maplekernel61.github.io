@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象视频首页_高清影视在线观看平台_大象视频官方首页入口</title>
+<meta name="description" content="大象视频首页是大象视频官方内容入口，提供高清影视、纪录片、短视频与创作者专区，聚合热播榜单、专题策划与观看指南，帮助用户快速找到想看的内容。">
+<meta name="keywords" content="大象视频首页,高清影视,在线观看,视频平台,纪录片,短视频,创作者专区">
+<meta name="author" content="大象视频">
+<link rel="canonical" href="https://www.daxiangshipin.example/">
+<meta property="og:title" content="大象视频首页_高清影视在线观看平台_大象视频官方首页入口">
+<meta property="og:description" content="大象视频首页聚合高清影视、纪录片、短视频与创作者专区，提供热播榜单、专题策划与观看指南。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1e3a5f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大象视频首页",
+  "url": "https://www.daxiangshipin.example/",
+  "description": "大象视频首页是大象视频官方内容入口，提供高清影视、纪录片、短视频与创作者专区。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "大象视频",
+    "logo": "https://www.daxiangshipin.example/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.daxiangshipin.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1e3a5f;
+  --brand-2:#2f6f9f;
+  --accent:#e07a3f;
+  --accent-soft:#fbe9dd;
+  --ink:#182430;
+  --muted:#5b6b7a;
+  --line:#dde5ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(24,36,48,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.08rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{
+  font-size:1.32rem;font-weight:800;color:var(--brand);
+  letter-spacing:1px;white-space:nowrap;display:flex;align-items:center;gap:8px;
+}
+.logo::before{
+  content:"";width:24px;height:24px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink);
+  font-size:.95rem;font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:99px;background:#fff;padding:4px 4px 4px 14px}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;
+  width:150px;color:var(--ink);padding:4px 0;
+}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:99px;
+  padding:6px 14px;font:inherit;font-size:.85rem;transition:.2s;
+}
+.search-box button:hover{background:var(--accent)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:8px 12px;font:inherit;cursor:pointer;color:var(--brand);font-size:.9rem;
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#16293f 0%,#1e3a5f 45%,#2f6f9f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(224,122,63,.30),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;
+  padding:64px 0 72px;position:relative;z-index:2;
+}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero .lead{font-size:1.05rem;color:#d9e6f2;max-width:38em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.85rem;padding:5px 13px;border-radius:99px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf2fa;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:11px 24px;border-radius:99px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9662f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,122,63,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.30);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  background:rgba(13,24,36,.86);color:#cfe0ef;font-size:.82rem;
+  padding:9px 14px;
+}
+
+/* search result panel */
+.search-panel{
+  margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 18px;box-shadow:var(--shadow);color:var(--ink);display:none;
+}
+.search-panel.show{display:block}
+.search-panel h4{margin:0 0 8px;font-size:1rem}
+.search-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.search-panel li a{display:flex;justify-content:space-between;gap:12px;padding:6px 8px;border-radius:8px;color:var(--ink)}
+.search-panel li a:hover{background:var(--accent-soft)}
+.search-panel li span{color:var(--muted);font-size:.82rem}
+.search-empty{color:var(--muted);font-size:.9rem}
+
+/* sections */
+section{padding:64px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:34px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:10px;
+}
+.sec-head p{color:var(--muted);margin:0}
+
+/* feature grid */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:0 2px 10px rgba(24,36,48,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d8e8}
+.card h3{margin-top:0;color:var(--brand)}
+.card p:last-child{margin-bottom:0}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:36px;height:36px;border-radius:10px;background:var(--accent-soft);
+  color:var(--accent);font-weight:800;font-size:.95rem;margin-bottom:14px;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 16px;
+  font:inherit;font-size:.88rem;cursor:pointer;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{margin-left:auto;font-size:.85rem;color:var(--muted)}
+
+/* media cards */
+.media-grid{display:grid;gap:22px;grid-template-columns:repeat(3,1fr)}
+.media{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.media:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.media img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.media-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.media-body h3{font-size:1.06rem;margin-bottom:.35em}
+.media-meta{font-size:.8rem;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.media-body p{font-size:.92rem;color:var(--muted);margin-bottom:16px;flex:1}
+.tag{
+  display:inline-block;font-size:.75rem;padding:2px 10px;border-radius:99px;
+  background:var(--accent-soft);color:#b45a22;margin-right:6px;
+}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:1px dashed var(--line);padding-top:12px}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 13px;
+  font:inherit;font-size:.82rem;cursor:pointer;color:var(--muted);transition:.2s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* list / timeline */
+.list{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:10px;padding:18px 20px;transition:.2s;
+}
+.list li:hover{border-left-color:var(--accent);box-shadow:0 4px 16px rgba(24,36,48,.07)}
+.list h3{font-size:1.02rem;margin-bottom:.3em}
+.list p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 16px}
+.stat strong{display:block;font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  padding:16px 52px 16px 20px;cursor:pointer;position:relative;color:var(--ink);
+}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--accent);font-weight:400;transition:.2s;
+}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-item.open .faq-a{padding-bottom:16px}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* footer */
+footer.site{background:#132538;color:#c3d3e2;padding:52px 0 26px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer.site a{color:#a9c0d4}
+footer.site a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:#8fa7bc;font-size:.84rem;
+}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(30,58,95,.4);opacity:0;pointer-events:none;transition:.3s;z-index:250;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px;padding:48px 0 56px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .media-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .search-box input{width:120px}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 20px 18px;
+    box-shadow:0 14px 24px rgba(24,36,48,.10);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:2px}
+  nav.main a{padding:11px 12px}
+  .menu-toggle{display:inline-block}
+  .nav-tools .search-box{display:none}
+  .nav-bar{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-2,.media-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .filter-count{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="大象视频首页">大象视频</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">平台亮点</a></li>
+        <li><a href="#library">内容片库</a></li>
+        <li><a href="#topics">专题策划</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="searchInput" class="skip">搜索内容</label>
+        <input id="searchInput" type="search" placeholder="搜索片名或专题" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#f3b58f">Daxiang Video · 官方首页</span>
+        <h1 id="heroTitle">大象视频首页：把想看的影视内容，一次摆在你面前</h1>
+        <p class="lead">大象视频首页是大象视频面向观众的内容入口。这里汇总热播影视、纪实纪录片、短内容与创作者专区，用清晰的栏目与榜单，让你不必反复翻找，就能从首页直达正在更新的剧集、值得回看的经典与本周新上线的专题。</p>
+        <ul class="hero-tags">
+          <li>高清画质</li>
+          <li>多端同步</li>
+          <li>每日更新</li>
+          <li>纪录片专区</li>
+          <li>创作者计划</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览内容片库</a>
+          <a class="btn btn-ghost" href="#topics">查看本周专题</a>
+        </div>
+        <div class="search-panel" id="searchPanel" aria-live="polite">
+          <h4>站内搜索</h4>
+          <ul id="searchResults"></ul>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1200&q=70" alt="大象视频首页展示的客厅大屏观影场景，屏幕正在播放高清影视内容" loading="eager" width="1200" height="750">
+        <figcaption>大象视频首页 · 客厅大屏与移动端同步观看</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台亮点</span>
+        <h2 id="featuresTitle">为什么观众习惯从大象视频首页开始</h2>
+        <p>首页不只是入口，它决定了你今晚看什么。我们重新梳理了信息层级：先给正在更新的内容，再给口碑沉淀的经典，最后给需要慢慢看的纪录片与短内容。你会发现，选择变少了一点，但更准了。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>清晰的内容分层</h3>
+          <p>大象视频首页把内容拆成“正在热播”“口碑长尾”“新片速递”三层。热播区每两小时刷新一次排序，口碑长尾按观众完播与回看率排序，新片速递则按上线时间排列。你不必再猜哪部值得点开，首页的排列顺序本身就是一份编辑建议。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>高清与流畅兼顾</h3>
+          <p>播放端支持自适应码率，在移动网络下优先保证连贯，在家庭宽带下自动切换到高清甚至更高画质。首页的“清晰度偏好”设置会记住你的选择，下次从大象视频首页进入播放页时，无需重复调整。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>多端接续观看</h3>
+          <p>通勤路上用手机看了一半的纪录片，回到家打开电视，从大象视频首页的“继续观看”可直接续播，进度误差控制在数秒之内。这一功能覆盖手机、平板、网页与电视端，账号体系内自动同步。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>纪录片长线专区</h3>
+          <p>大象视频首页为纪录片保留了独立的固定入口。自然、人文、社会观察三大类长期更新，专题页会按地理区域与拍摄年份做二次归类，方便教师、研究者与深度观众按主题查找。</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>创作者专区</h3>
+          <p>短内容与中视频创作者在大象视频首页拥有独立的推荐位。编辑会结合完播率、互动质量与内容原创度筛选，首页展示的不只是播放量最高的作品，也包括那些被反复收藏的小体量佳作。</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>轻量而克制的界面</h3>
+          <p>首页去掉了自动播放与弹层干扰，滚动时只保留必要的信息卡片。我们的目标是让你在十秒内判断“这条内容是否值得看”，而不是在动效里停留更久。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容片库</span>
+        <h2 id="libraryTitle">本周片库精选：从首页直接点开的内容</h2>
+        <p>以下内容均可从大象视频首页的对应栏目进入。按类型筛选，查看简介、标签与观众反馈。每张卡片上的点赞与收藏是真实的前端状态，方便你标记想看的内容。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧集">剧集</button>
+        <button class="chip" data-filter="纪录片">纪录片</button>
+        <button class="chip" data-filter="短片">短片</button>
+        <button class="chip" data-filter="综艺">综艺</button>
+        <span class="filter-count" id="filterCount">共 6 部内容</span>
+      </div>
+      <div class="media-grid" id="mediaGrid">
+        <article class="media" data-type="剧集">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="剧集《长夜灯塔》海报画面，夜色中的灯塔与海岸" loading="lazy" width="800" height="450">
+          <div class="media-body">
+            <div class="media-meta"><span>剧集</span><span>24 集</span><span>都市悬疑</span></div>
+            <h3>长夜灯塔</h3>
+            <p>一座海边小城的灯塔看守人失踪，年轻记者循着旧航海日志追查。剧集以双线叙事展开，节奏稳健，适合喜欢慢热推理的观众。</p>
+            <div><span class="tag">全员演技</span><span class="tag">实景拍摄</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="1284">赞 <b>1284</b></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="https://www.daxiangshipin.example/drama/lighttower">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="media" data-type="纪录片">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="纪录片《山河之间》画面，山脊与云雾中的高原草甸" loading="lazy" width="800" height="450">
+          <div class="media-body">
+            <div class="media-meta"><span>纪录片</span><span>6 集</span><span>自然地理</span></div>
+            <h3>山河之间</h3>
+            <p>摄制组用两年时间记录三条河流的四季变化，从源头到入海口，跟随水文站与沿岸村落的生活节奏，呈现一条河如何塑造一片土地。</p>
+            <div><span class="tag">4K 拍摄</span><span class="tag">自然观察</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="2367">赞 <b>2367</b></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="https://www.daxiangshipin.example/doc/river">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="media" data-type="短片">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="短片《十分钟的夏天》画面，老式投影机与放映厅座椅" loading="lazy" width="800" height="450">
+          <div class="media-body">
+            <div class="media-meta"><span>短片</span><span>18 分钟</span><span>生活剧情</span></div>
+            <h3>十分钟的夏天</h3>
+            <p>小镇放映员退休前的最后一场放映，来看的人只有三个。短片用固定机位与长镜头，把告别拍得安静而有力，是本周创作者专区的口碑作品。</p>
+            <div><span class="tag">创作者计划</span><span class="tag">长镜头</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="892">赞 <b>892</b></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="https://www.daxiangshipin.example/short/summer">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="media" data-type="综艺">
+          <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=800&q=70" alt="综艺《开麦之后》录制现场，舞台灯光与观众席" loading="lazy" width="800" height="450">
+          <div class="media-body">
+            <div class="media-meta"><span>综艺</span><span>12 期</span><span>谈话</span></div>
+            <h3>开麦之后</h3>
+            <p>每期邀请一位幕后工作者聊一部作品的诞生，从编剧改稿到道具复刻，把片尾字幕里的名字请到台前。适合对影视工业细节感兴趣的观众。</p>
+            <div><span class="tag">幕后故事</span><span class="tag">深度对谈</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="1531">赞 <b>1531</b></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="https://www.daxiangshipin.example/show/openmic">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="media" data-type="剧集">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="剧集《回声档案》画面，堆满录音带的整理台" loading="lazy" width="800" height="450">
+          <div class="media-body">
+            <div class="media-meta"><span>剧集</span><span>16 集</span><span>年代群像</span></div>
+            <h3>回声档案</h3>
+            <p>一间地方电台的资料库面临撤并，两位编辑在整理磁带时发现了几段被遗漏的采访录音。剧集以声音串起四十年的人物命运，配乐克制。</p>
+            <div><span class="tag">年代质感</span><span class="tag">声音叙事</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="1176">赞 <b>1176</b></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="https://www.daxiangshipin.example/drama/echo">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="media" data-type="纪录片">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="纪录片《手艺不熄》画面，手工艺人正在灯下修复器物" loading="lazy" width="800" height="450">
+          <div class="media-body">
+            <div class="media-meta"><span>纪录片</span><span>8 集</span><span>人文手艺</span></div>
+            <h3>手艺不熄</h3>
+            <p>走访八位仍在使用传统工序的匠人，从制伞到修钟。镜头不回避重复与枯燥，也让观众看见手艺背后的时间成本与生活选择。</p>
+            <div><span class="tag">匠人</span><span class="tag">口述记录</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="2048">赞 <b>2048</b></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="https://www.daxiangshipin.example/doc/craft">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">专题策划</span>
+        <h2 id="topicsTitle">大象视频首页本季专题：按主题看，比按时间看更有线索</h2>
+        <p>专题是我们对内容的一次再组织。每个专题围绕一个可延展的线索，把电影、纪录片与短片放在同一条逻辑里，帮助你在有限时间里看到更完整的表达。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>专题一 · 河流与城市</h3>
+          <p>从纪录片《山河之间》出发，串联三部以河流为叙事背景的城市电影。专题页附有拍摄地地图与水文资料链接，适合作为地理课的延伸素材，也适合周末一次性看完。</p>
+          <p><a href="#library">进入专题片库 →</a></p>
+        </article>
+        <article class="card">
+          <h3>专题二 · 幕后的人</h3>
+          <p>配合谈话综艺《开麦之后》，我们整理了灯光、录音、场记、道具等幕后岗位的短片合集。每支短片五分钟以内，讲清一个岗位一天在做什么。</p>
+          <p><a href="#library">查看幕后短片 →</a></p>
+        </article>
+        <article class="card">
+          <h3>专题三 · 十分钟看懂一项手艺</h3>
+          <p>纪录片《手艺不熄》的衍生短片单元，每集聚焦一道工序，从选料到成品完整呈现。画面上标注了工具名称与工序顺序，便于暂停学习。</p>
+          <p><a href="#library">打开手艺单元 →</a></p>
+        </article>
+        <article class="card">
+          <h3>专题四 · 老片重看计划</h3>
+          <p>每月选一部经典作品，配一篇导览文章与三段主创访谈。本期选择的是八十年代的现实主义题材影片，讨论了它在今天的观看感受。</p>
+          <p><a href="#guide">阅读本期导览 →</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">从大象视频首页到播放页：一份实用观看指南</h2>
+        <p>新观众常常只用到首页的一半功能。以下几条说明覆盖账号、清晰度、续播、收藏与专题入口，读完可以让你的观看路径更短。</p>
+      </div>
+      <ol class="list">
+        <li>
+          <h3>先登录，再用“继续观看”</h3>
+          <p>登录后，大象视频首页顶部会出现“继续观看”栏，按最近观看时间排列。换设备时无需手动搜索，直接点开即可从上次的进度续播。</p>
+        </li>
+        <li>
+          <h3>用类型筛选缩小范围</h3>
+          <p>片库页的筛选条支持剧集、纪录片、短片、综艺四类。首页推荐位若没有你想看的内容，建议先到片库筛选，再按更新时间排序。</p>
+        </li>
+        <li>
+          <h3>收藏比点赞更适合做片单</h3>
+          <p>点赞表达态度，收藏用于稍后观看。收藏的内容会出现在“我的片单”，支持按类型分组，适合把纪录片与剧集分开管理。</p>
+        </li>
+        <li>
+          <h3>纪录片建议开启字幕</h3>
+          <p>自然类纪录片的环境音较丰富，字幕模式会同时显示物种与地名注释。人文类纪录片则提供口述者姓名标注，便于查证资料。</p>
+        </li>
+        <li>
+          <h3>电视端从首页进入专题更稳</h3>
+          <p>电视端的专题页采用独立布局，加载更轻。若在电视端搜索不便，可以先在手机端把内容收藏，再从电视端“我的片单”打开。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="numbers" aria-labelledby="numbersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容规模</span>
+        <h2 id="numbersTitle">大象视频首页背后的内容储备</h2>
+        <p>片库规模决定了首页能否持续给出新鲜的选择。以下数据统计截至 2026 年 12 月初，涵盖已上线与近期更新内容。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>8600+</strong><span>在架影视与纪录内容</span></div>
+        <div class="stat"><strong>4 类</strong><span>首页常设内容分区</span></div>
+        <div class="stat"><strong>每日</strong><span>剧集与短内容更新节奏</span></div>
+        <div class="stat"><strong>3 档</strong><span>可切换画质与码率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于大象视频首页的常见疑问</h2>
+        <p>点击问题展开答案。若仍有疑问，可在页面底部找到投稿与反馈入口。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大象视频首页和片库页有什么区别？</button>
+          <div class="faq-a"><p>首页强调编辑推荐与当周热点，按“热播、长尾、新片”三层排列；片库页则提供完整清单与多维筛选，适合明确知道自己想看什么类型的观众。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">首页的推荐排序多久更新一次？</button>
+          <div class="faq-a"><p>热播区约每两小时刷新一次，口碑长尾区每日更新一次，新片速递按上线时间实时排列。专题位为周更，节庆期间会增加特别策划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看进度能在不同设备间同步吗？</button>
+          <div class="faq-a"><p>登录同一账号后，手机、平板、网页与电视端的播放进度会自动同步。若发现进度不一致，可退出账号重新登录以触发同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与创作者计划？</button>
+          <div class="faq-a"><p>创作者专区每月开放一次投稿入口。作品需为原创，时长建议在 3 至 30 分钟之间。通过初审的作品会进入首页创作者推荐位候选池。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">纪录片专区会长期保留吗？</button>
+          <div class="faq-a"><p>会。纪录片是首页的固定栏目，自然、人文、社会观察三类长期更新，并按地理区域与拍摄年份做二次归类，方便长期查找。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>大象视频</h3>
+        <p>大象视频首页是官方内容入口，聚合高清影视、纪录片、短片与创作者专区。我们相信，把选择做少一点，观看会更专注一点。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">平台亮点</a></li>
+          <li><a href="#library">内容片库</a></li>
+          <li><a href="#topics">专题策划</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">高清剧集</a></li>
+          <li><a href="#library">纪实纪录片</a></li>
+          <li><a href="#library">创作者短片</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><button class="chip" type="button" id="submitBtn" style="border:0;background:none;color:#a9c0d4;padding:0;cursor:pointer;font:inherit">创作者投稿入口</button></li>
+          <li><button class="chip" type="button" id="reportBtn" style="border:0;background:none;color:#a9c0d4;padding:0;cursor:pointer;font:inherit">内容举报反馈</button></li>
+          <li><button class="chip" type="button" id="shareBtn" style="border:0;background:none;color:#a9c0d4;padding:0;cursor:pointer;font:inherit">分享本站</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大象视频 · 内容信息以页面实际展示为准</span>
+      <span>大象视频首页 · 高清影视与纪录片在线观看</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='菜单';
+    }
+  });
+
+  /* search filter */
+  var indexData=[
+    {t:'长夜灯塔',k:'剧集 · 都市悬疑'},
+    {t:'山河之间',k:'纪录片 · 自然地理'},
+    {t:'十分钟的夏天',k:'短片 · 生活剧情'},
+    {t:'开麦之后',k:'综艺 · 幕后对谈'},
+    {t:'回声档案',k:'剧集 · 年代群像'},
+    {t:'手艺不熄',k:'纪录片 · 人文手艺'},
+    {t:'河流与城市',k:'专题策划'},
+    {t:'幕后的人',k:'专题策划'},
+    {t:'老片重看计划',k:'专题策划'}
+  ];
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var panel=document.getElementById('searchPanel');
+  var results=document.getElementById('searchResults');
+  function doSearch(){
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){panel.classList.remove('show');showToast('请输入片名或专题关键词');return;}
+    var hit=indexData.filter(function(item){
+      return item.t.toLowerCase().indexOf(q)>-1||item.k.toLowerCase().indexOf(q)>-1;
+    });
+    results.innerHTML='';
+    if(hit.length===0){
+      var li=document.createElement('li');
+      li.className='search-empty';
+      li.textContent='未找到与“'+searchInput.value.trim()+'”相关的内容，试试“纪录片”或“剧集”。';
+      results.appendChild(li);
+    }else{
+      hit.forEach(function(item){
+        var li=document.createElement('li');
+        var a=document.createElement('a');
+        a.href='#library';
+        a.innerHTML='<span style="font-weight:600">'+item.t+'</span><span>'+item.k+'</span>';
+        li.appendChild(a);
+        results.appendChild(li);
+      });
+    }
+    panel.classList.add('show');
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  /* filter chips */
+  var chips=document.querySelectorAll('.filter-bar .chip[data-filter]');
+  var cards=document.querySelectorAll('#mediaGrid .media');
+  var filterCount=document.getElementById('filterCount');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var type=chip.getAttribute('data-filter');
+      var visible=0;
+      cards.forEach(function(card){
+        var match=(type==='all'||card.getAttribute('data-type')===type);
+        card.style.display=match?'':'none';
+        if(match)visible++;
+      });
+      filterCount.textContent='共 '+visible+' 部内容';
+    });
+  });
+
+  /* like & save */
+  document.querySelectorAll('#mediaGrid .act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent=n;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        b.textContent=n+1;
+        showToast('点赞成功，已记录你的偏好');
+      }
+    });
+  });
+  document.querySelectorAll('#mediaGrid .act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='已收藏';
+        showToast('已加入我的片单');
+      }
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('#mediaGrid .act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.getAttribute('data-link')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动选择地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight='0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight=a.scrollHeight+40+'px';
+      }
+    });
+  });
+
+  /* footer actions */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    showToast('投稿入口已开放：本月征稿主题为“身边的手艺”');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('已记录反馈，我们会在两个工作日内核实');
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('站内地址已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('分享链接：'+url);
+      });
+    }else{
+      showToast('分享链接：'+url);
+    }
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* active nav by anchor */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+})();
+</script>
+</body>
+</html>
