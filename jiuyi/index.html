@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一免费版电脑版官网_九一免费版电脑客户端下载_九一免费版电脑版功能说明</title>
+<meta name="description" content="九一免费版电脑版官网，提供九一免费版电脑客户端下载、安装指引与功能说明，介绍九一免费版电脑版在效率办公、文件整理与日常使用场景中的实用能力。">
+<meta name="keywords" content="九一免费版电脑版官网,九一免费版电脑客户端,九一免费版电脑版下载">
+<meta name="theme-color" content="#1f4e8c">
+<link rel="canonical" href="https://www.91free-pc.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九一免费版电脑版官网",
+  "url": "https://www.91free-pc.example.com/",
+  "description": "九一免费版电脑版官网，提供电脑客户端下载、安装指引与功能说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九一免费版电脑版官网",
+    "foundingDate": "2019-05-08"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91free-pc.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f4e8c;
+    --brand-2:#2f7fd1;
+    --brand-3:#e8f1fb;
+    --accent:#f2a03d;
+    --accent-2:#ffe9c9;
+    --ink:#1c2430;
+    --ink-2:#4a5768;
+    --line:#d8e2ee;
+    --bg:#f6f9fd;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 28px rgba(31,78,140,.10);
+    --shadow-hover:0 14px 36px rgba(31,78,140,.20);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--ink);}
+  h1{font-size:clamp(1.6rem,3.2vw,2.45rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,1.7vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:12px;top:12px;z-index:99;background:var(--white);padding:10px 16px;border-radius:8px;box-shadow:var(--shadow);}
+
+  /* ===== 顶栏 ===== */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:saturate(160%) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:18px;min-height:66px;justify-content:space-between;flex-wrap:wrap;}
+  .logo{
+    font-weight:800;font-size:1.1rem;color:var(--brand);display:flex;align-items:center;gap:9px;
+    letter-spacing:.4px;white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:9px;flex:0 0 34px;
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+    color:#fff;display:grid;place-items:center;font-size:.92rem;font-weight:800;
+  }
+  nav.main{display:flex;gap:4px;flex-wrap:wrap;}
+  nav.main a{
+    padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+    transition:background .18s,color .18s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none;}
+  .bar-tools{display:flex;align-items:center;gap:10px;}
+  .btn{
+    border:1px solid transparent;border-radius:10px;padding:9px 18px;font-size:.94rem;font-weight:600;
+    cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+    font-family:inherit;display:inline-flex;align-items:center;gap:7px;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 18px rgba(47,127,209,.30);}
+  .btn-primary:hover,.btn-primary:focus-visible{box-shadow:0 10px 26px rgba(47,127,209,.42);color:#fff;text-decoration:none;}
+  .btn-ghost{background:var(--white);border-color:var(--line);color:var(--brand);}
+  .btn-ghost:hover{border-color:var(--brand-2);background:var(--brand-3);text-decoration:none;}
+  .btn-soft{background:var(--accent-2);color:#8a5410;border-color:#f6d9ac;}
+  .btn-soft:hover{background:#ffe0b0;text-decoration:none;}
+  .menu-toggle{display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:1.05rem;color:var(--brand);}
+
+  /* ===== Hero ===== */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 88% -10%,rgba(47,127,209,.22),transparent 70%),
+      linear-gradient(160deg,#eef5fd 0%,#f9fbfe 55%,#eaf2fc 100%);
+    border-bottom:1px solid var(--line);
+    padding:clamp(38px,6vw,74px) 0 clamp(30px,4vw,56px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,54px);align-items:center;}
+  .tag{
+    display:inline-block;background:var(--white);border:1px solid var(--line);color:var(--brand);
+    font-size:.82rem;font-weight:600;letter-spacing:.6px;padding:5px 13px;border-radius:999px;margin-bottom:16px;
+  }
+  .hero h1 .hl{color:var(--brand);}
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);max-width:36em;}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;}
+  .hero-stats{display:flex;gap:clamp(14px,3vw,34px);margin-top:30px;flex-wrap:wrap;}
+  .hero-stats div strong{display:block;font-size:clamp(1.25rem,2vw,1.6rem);color:var(--brand);line-height:1.2;}
+  .hero-stats div span{font-size:.85rem;color:var(--ink-2);}
+  .hero-card{
+    background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;
+    box-shadow:var(--shadow);
+  }
+  .screen{
+    border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--brand-3);
+  }
+  .screen img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .hero-card ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px;}
+  .hero-card li{display:flex;gap:10px;font-size:.93rem;color:var(--ink-2);align-items:flex-start;}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--brand-2);margin-top:8px;flex:0 0 8px;}
+
+  /* ===== 通用 section ===== */
+  section{padding:clamp(44px,6vw,76px) 0;}
+  section.alt{background:var(--white);border-block:1px solid var(--line);}
+  .sec-head{max-width:46em;margin-bottom:clamp(24px,3.4vw,40px);}
+  .sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.86rem;letter-spacing:1.2px;text-transform:uppercase;}
+  .sec-head p{margin-bottom:0;}
+
+  /* ===== 搜索/筛选 ===== */
+  .filter-bar{
+    display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:26px;
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow);
+  }
+  .filter-bar label{font-size:.88rem;font-weight:600;color:var(--ink);}
+  .search-box{display:flex;gap:8px;flex:1 1 260px;}
+  .search-box input{
+    flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font-size:.95rem;
+    font-family:inherit;color:var(--ink);background:var(--bg);
+  }
+  .search-box input:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(47,127,209,.16);}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;}
+  .chip{
+    border:1px solid var(--line);background:var(--bg);color:var(--ink-2);border-radius:999px;
+    padding:6px 14px;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+  /* ===== 卡片网格 ===== */
+  .grid{display:grid;gap:clamp(16px,2.2vw,24px);}
+  .grid-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .grid-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd3ee;}
+  .card img{aspect-ratio:16/9;object-fit:cover;width:100%;background:var(--brand-3);}
+  .card-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{font-size:1.06rem;margin-bottom:8px;}
+  .card-body p{font-size:.92rem;margin-bottom:14px;}
+  .card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--ink-2);}
+  .badge{background:var(--brand-3);color:var(--brand);border-radius:6px;padding:2px 9px;font-size:.76rem;font-weight:600;}
+  .hidden{display:none !important;}
+  .empty-note{display:none;padding:22px;border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);color:var(--ink-2);text-align:center;}
+  .empty-note.show{display:block;}
+
+  /* ===== 下载面板 ===== */
+  .download-panel{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,3vw,40px);
+    background:linear-gradient(140deg,#1f4e8c,#2f7fd1);border-radius:20px;padding:clamp(24px,3.4vw,44px);
+    color:#fff;box-shadow:0 18px 44px rgba(31,78,140,.30);
+  }
+  .download-panel h2,.download-panel h3{color:#fff;}
+  .download-panel p{color:#dcebfb;}
+  .dl-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+  .dl-list li{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:12px;
+    padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.93rem;
+  }
+  .dl-list li span{color:#dcebfb;font-size:.82rem;}
+  .dl-list .btn{background:#fff;color:var(--brand);padding:7px 14px;font-size:.84rem;box-shadow:none;}
+  .dl-list .btn:hover{background:var(--accent-2);color:#7c4a0a;}
+  .verify{
+    margin-top:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;
+    background:rgba(255,255,255,.10);border:1px dashed rgba(255,255,255,.34);border-radius:12px;padding:12px 15px;
+    font-size:.86rem;color:#e6f0fb;
+  }
+
+  /* ===== 时间线 ===== */
+  .timeline{position:relative;margin:0;padding:0 0 0 26px;list-style:none;border-left:2px solid var(--line);}
+  .timeline li{position:relative;padding:0 0 26px 8px;}
+  .timeline li::before{
+    content:"";position:absolute;left:-35px;top:7px;width:12px;height:12px;border-radius:50%;
+    background:var(--white);border:3px solid var(--brand-2);
+  }
+  .timeline .t-date{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px;}
+  .timeline h3{font-size:1.02rem;margin:2px 0 6px;}
+  .timeline p{font-size:.92rem;margin:0;}
+
+  /* ===== FAQ ===== */
+  .faq{display:grid;gap:12px;}
+  .faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:16px 18px;font-size:.98rem;font-weight:600;
+    color:var(--ink);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:14px;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .ind{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .2s;flex:0 0 auto;}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;}
+  .faq-a p{font-size:.93rem;margin:0 0 16px;}
+  .faq-item.open .faq-a{max-height:320px;}
+
+  /* ===== 文章列表 ===== */
+  .post{
+    display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line);align-items:flex-start;
+  }
+  .post:last-child{border-bottom:0;}
+  .post .thumb{flex:0 0 108px;border-radius:10px;overflow:hidden;border:1px solid var(--line);}
+  .post .thumb img{aspect-ratio:4/3;object-fit:cover;}
+  .post h3{font-size:1rem;margin-bottom:5px;}
+  .post p{font-size:.9rem;margin-bottom:8px;}
+  .post .card-meta{font-size:.8rem;}
+
+  /* ===== 互动 ===== */
+  .interact{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+  .pill-btn{
+    display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--white);
+    border-radius:999px;padding:7px 15px;font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+    font-family:inherit;transition:.18s;
+  }
+  .pill-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-3);}
+  .pill-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .pill-btn.liked{background:#fdeaea;border-color:#f0b6b6;color:#c23a3a;}
+  .pill-btn.saved{background:var(--accent-2);border-color:#f3cf9a;color:#8a5410;}
+
+  /* ===== 评论 ===== */
+  .comment-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:18px;}
+  .comment-list{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:14px;}
+  .comment-list li{display:flex;gap:12px;font-size:.92rem;color:var(--ink-2);}
+  .avatar{
+    width:36px;height:36px;flex:0 0 36px;border-radius:50%;display:grid;place-items:center;
+    background:var(--brand-3);color:var(--brand);font-weight:700;font-size:.85rem;
+  }
+  .comment-list strong{color:var(--ink);font-size:.9rem;}
+  .comment-form{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start;}
+  .comment-form textarea{
+    flex:1 1 240px;min-height:74px;border:1px solid var(--line);border-radius:10px;padding:11px 13px;
+    font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);resize:vertical;
+  }
+  .comment-form textarea:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(47,127,209,.16);}
+  .more-comments{display:none;}
+  .more-comments.show{display:grid;}
+
+  /* ===== Toast ===== */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);
+    background:var(--ink);color:#fff;padding:11px 20px;border-radius:999px;font-size:.9rem;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:120;max-width:86vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ===== 回到顶部 ===== */
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+    background:var(--white);color:var(--brand);font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+    display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand);color:#fff;}
+
+  /* ===== 页脚 ===== */
+  footer.site{
+    background:#12253f;color:#b9cbe2;padding:clamp(38px,5vw,60px) 0 26px;font-size:.9rem;
+  }
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:14px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:clamp(20px,3vw,40px);}
+  footer.site a{color:#b9cbe2;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;}
+  .foot-bottom{
+    margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.13);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8fa7c4;
+  }
+  .foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-bottom:12px;font-size:1.02rem;}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .download-panel{grid-template-columns:1fr;}
+    .grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-flex;align-items:center;}
+    nav.main{
+      display:none;width:100%;flex-direction:column;gap:2px;padding:8px 0 14px;border-top:1px solid var(--line);
+    }
+    nav.main.open{display:flex;}
+    nav.main a{padding:11px 12px;border-radius:9px;}
+    .bar{align-items:flex-start;}
+    .bar-tools{width:100%;justify-content:space-between;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .post .thumb{flex-basis:88px;}
+    .hero-stats{gap:20px;}
+    section{padding:38px 0;}
+    .foot-grid{grid-template-columns:1fr;}
+    #toTop{right:14px;bottom:16px;}
+  }
+  @media (max-width:420px){
+    .bar-tools .btn-primary{padding:8px 13px;font-size:.86rem;}
+    .filter-bar{padding:12px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="九一免费版电脑版官网首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span>九一免费版电脑版官网</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <a href="#intro">产品概览</a>
+      <a href="#features">核心功能</a>
+      <a href="#download">电脑版下载</a>
+      <a href="#scenes">使用场景</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="bar-tools">
+      <button class="btn btn-ghost" id="copyLink" type="button">复制本页</button>
+      <a class="btn btn-primary" href="#download">获取电脑版</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">电脑端 · 效率工具 · 免费使用</span>
+        <h1 id="heroTitle">九一免费版电脑版官网：<span class="hl">让桌面操作更顺手的免费效率工具</span></h1>
+        <p class="lead">九一免费版电脑版官网面向日常办公与学习人群，提供九一免费版电脑客户端的下载入口、安装指引与功能说明。它把文件整理、窗口调度、快捷操作与轻量记录集中在一个干净的桌面面板上，减少来回切换的消耗，让电脑真正围绕你的节奏工作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">下载九一免费版电脑版</a>
+          <a class="btn btn-ghost" href="#features">查看功能说明</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7 年</strong><span>持续迭代的桌面工具</span></div>
+          <div><strong>32 项</strong><span>常用桌面效率能力</span></div>
+          <div><strong>3 步</strong><span>完成安装与首次配置</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="客户端界面速览">
+        <div class="screen">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=900&q=70" alt="九一免费版电脑版官网展示的电脑桌面效率面板界面" width="900" height="563" loading="eager">
+        </div>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span>桌面面板一键唤起，常用操作不过两步</li>
+          <li><span class="dot" aria-hidden="true"></span>窗口与文件批量整理，告别杂乱桌面</li>
+          <li><span class="dot" aria-hidden="true"></span>纯本地运行，无强制登录与广告弹窗</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 产品概览 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Product Overview</span>
+        <h2 id="introTitle">九一免费版电脑版是什么：一个围绕桌面效率的轻量工具</h2>
+        <p>很多人对电脑的期待很简单：打开就能进入状态，关掉不留负担。九一免费版电脑版正是沿着这个思路设计的。它不追求堆叠功能，而是把高频的桌面动作——找文件、切窗口、记待办、清理重复内容——收拢到统一入口，用一致的操作逻辑降低记忆成本。官网把这款工具的能力、适用人群与安装流程讲清楚，方便你在下载之前做出判断。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">定位</span>
+            <h3>桌面效率而非全能管家</h3>
+            <p>九一免费版电脑版专注桌面场景，不做首页资讯推送，也不捆绑无关组件。启动后只保留一个可收起的侧边面板，需要时出现，不需要时安静待在托盘，把注意力还给正在处理的事情。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">人群</span>
+            <h3>适合办公、学习与内容整理者</h3>
+            <p>经常同时开十几个窗口的上班族、需要归档大量资料的学生、习惯把素材按项目归类的创作者，都能从九一免费版电脑版的整理与快捷能力中受益。功能按模块拆分，可按需开启。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">原则</span>
+            <h3>免费使用，数据留在本机</h3>
+            <p>九一免费版电脑版的核心模块对所有用户免费开放。文件索引与操作记录默认保存在本机，不上传云端；如果你愿意，也可以手动导出配置，在另一台电脑上快速恢复工作环境。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心功能 + 筛选搜索 -->
+  <section id="features" class="alt" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Features</span>
+        <h2 id="featuresTitle">九一免费版电脑版核心功能：按模块组织的高频能力</h2>
+        <p>下面按使用频次梳理九一免费版电脑版的主要模块。你可以用搜索框或标签快速定位感兴趣的模块，输入关键词后列表会即时过滤，无需刷新页面。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="featSearch">搜索功能</label>
+        <div class="search-box">
+          <input id="featSearch" type="search" placeholder="如：窗口、文件、剪贴、快捷" autocomplete="off" aria-describedby="featSearchHint">
+          <button class="btn btn-ghost" id="featClear" type="button">清空</button>
+        </div>
+        <div class="chips" role="group" aria-label="功能标签筛选">
+          <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="文件" aria-pressed="false">文件</button>
+          <button class="chip" type="button" data-tag="窗口" aria-pressed="false">窗口</button>
+          <button class="chip" type="button" data-tag="快捷" aria-pressed="false">快捷</button>
+          <button class="chip" type="button" data-tag="记录" aria-pressed="false">记录</button>
+        </div>
+        <p id="featSearchHint" style="margin:0;font-size:.82rem;color:var(--ink-2);flex-basis:100%;">当前显示 <strong id="featCount">6</strong> 个模块</p>
+      </div>
+
+      <div class="grid grid-3" id="featGrid">
+        <article class="card" data-tags="文件 记录">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="九一免费版电脑版文件整理模块的桌面分类视图" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <h3>桌面文件归类</h3>
+            <p>按扩展名、修改时间与项目标签自动分组，把散落在桌面的文档、图片、压缩包归入清晰的文件夹结构，并提供整理前后的对照预览，确认后再执行。</p>
+            <div class="card-meta"><span class="badge">文件</span><span>高频使用</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="窗口 快捷">
+          <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=70" alt="九一免费版电脑版窗口布局与多任务切换功能示意" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <h3>窗口一键布局</h3>
+            <p>为不同工作流预设窗口组合，例如左侧文档、右侧资料、底部笔记。按下快捷键即可还原，开会投屏或截屏时尤其省心，不再手动拖拽调整大小。</p>
+            <div class="card-meta"><span class="badge">窗口</span><span>支持快捷键</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="快捷 记录">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="九一免费版电脑版剪贴记录面板界面展示" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <h3>剪贴记录面板</h3>
+            <p>保留最近复制过的文本、链接与图片缩略，支持按时间回看与一键再次复制。写方案时需要反复取用同一段素材，这个模块能省下大量切换时间。</p>
+            <div class="card-meta"><span class="badge">记录</span><span>本地存储</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="快捷 窗口">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=70" alt="九一免费版电脑版快捷指令与自动化入口设置界面" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <h3>快捷指令中心</h3>
+            <p>把常用操作编成指令，例如打开固定文件夹、启动一组软件、执行定时提醒。指令支持分组与备注，新电脑迁移时导出一次即可恢复整套使用习惯。</p>
+            <div class="card-meta"><span class="badge">快捷</span><span>可导出</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="文件">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="九一免费版电脑版重复文件与空间清理扫描结果" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <h3>重复内容清理</h3>
+            <p>扫描指定目录中的重复文件与相似图片，列出体积与路径供人工确认。清理策略偏保守，默认不删除系统目录内容，适合长期未整理的资料盘。</p>
+            <div class="card-meta"><span class="badge">文件</span><span>需手动确认</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="记录 快捷">
+          <img src="https://images.unsplash.com/photo-1454165205744-3b78555e5572?auto=format&fit=crop&w=800&q=70" alt="九一免费版电脑版轻量待办与日程记录模块" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <h3>轻量待办记录</h3>
+            <p>在面板里快速记下一句话待办，支持设定提醒时间与优先级。记录以纯文本格式保存，可随时导出，避免被单一工具绑定，也方便与同事共享清单。</p>
+            <div class="card-meta"><span class="badge">记录</span><span>可导出</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="featEmpty">没有找到匹配的功能模块，试试更短的关键词，或点击「全部」查看完整列表。</p>
+    </div>
+  </section>
+
+  <!-- 下载 -->
+  <section id="download" aria-labelledby="dlTitle">
+    <div class="wrap">
+      <div class="download-panel">
+        <div>
+          <span class="kicker" style="color:#ffd79b;font-weight:700;letter-spacing:1.2px;font-size:.84rem;">DOWNLOAD</span>
+          <h2 id="dlTitle">下载九一免费版电脑版客户端</h2>
+          <p>九一免费版电脑版提供 Windows 与 macOS 两个桌面版本，安装包体积约 62 MB。下载完成后双击安装程序，按向导提示步骤即可完成部署，首次启动会引导你选择常用模块，通常三分钟内即可开始使用。</p>
+          <div class="verify">
+            <span aria-hidden="true">🛡</span>
+            <span>安装包经完整性校验，下载页信息与版本说明保持同步更新。</span>
+          </div>
+        </div>
+        <div>
+          <ul class="dl-list">
+            <li>
+              <div>Windows 10 / 11 · 64 位<br><span>版本 9.1.12 · 更新于 2026 年 11 月</span></div>
+              <button class="btn" type="button" data-dl="Windows">获取</button>
+            </li>
+            <li>
+              <div>macOS 12 及以上 · Apple 芯片<br><span>版本 9.1.12 · 更新于 2026 年 11 月</span></div>
+              <button class="btn" type="button" data-dl="macOS">获取</button>
+            </li>
+            <li>
+              <div>macOS 12 及以上 · Intel 芯片<br><span>版本 9.1.11 · 更新于 2026 年 10 月</span></div>
+              <button class="btn" type="button" data-dl="macOS Intel">获取</button>
+            </li>
+          </ul>
+          <div class="interact">
+            <button class="pill-btn" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeNum">1,268</span></button>
+            <button class="pill-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+            <button class="pill-btn" id="shareBtn" type="button">↗ 分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用场景 -->
+  <section id="scenes" class="alt" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scenarios</span>
+        <h2 id="scenesTitle">九一免费版电脑版的使用场景</h2>
+        <p>工具的价值要在具体情境里体现。以下三个场景来自九一免费版电脑版用户的常见用法整理，描述的是操作方式与结果，不涉及任何账户或付费环节。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" alt="办公室桌面使用九一免费版电脑版进行多窗口工作的场景" width="900" height="506" loading="lazy">
+          <div class="card-body">
+            <h3>上午九点的多任务开工</h3>
+            <p>把邮件、日历、项目文档与沟通窗口一并唤出，九一免费版电脑版的窗口布局模块会按预设比例铺满屏幕，并记住每个窗口的位置。下班前关闭程序，第二天打开直接回到原样，减少每天重复摆窗口的时间。对于习惯固定工位的上班族，这种「环境记忆」比多开几个标签更实用。</p>
+            <div class="card-meta"><span class="badge">办公</span><span>窗口布局 + 快捷指令</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="学生使用九一免费版电脑版整理课程资料与笔记的桌面" width="900" height="506" loading="lazy">
+          <div class="card-body">
+            <h3>期末资料归档</h3>
+            <p>课程讲义、论文草稿、参考文献与研究图片混在一个文件夹里时，九一免费版电脑版的归类功能可以按类型分出子目录，并把重复下载的 PDF 标注出来。整理完成后导出一份文件清单，写进报告附录，比手动截图更清楚。</p>
+            <div class="card-meta"><span class="badge">学习</span><span>文件归类 + 重复清理</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=70" alt="内容创作者使用九一免费版电脑版汇总素材与剪贴记录" width="900" height="506" loading="lazy">
+          <div class="card-body">
+            <h3>素材汇总与文案拼接</h3>
+            <p>选题会结束后，把散落在聊天记录、网页与文档里的关键词、链接和图片一张张找回来最耗神。剪贴记录面板按时间保留这些碎片，写稿时直接调用；待办记录则把「还差一段引言」这类提示钉在眼前，避免遗漏。</p>
+            <div class="card-meta"><span class="badge">创作</span><span>剪贴记录 + 轻量待办</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="远程会议时使用九一免费版电脑版安排屏幕布局" width="900" height="506" loading="lazy">
+          <div class="card-body">
+            <h3>远程会议中的屏幕安排</h3>
+            <p>会议中需要同时展示文档与演示稿，手动调整窗口容易手忙脚乱。提前把会议布局存为快捷指令，共享屏幕时一键切换，结束后再切回工作布局。九一免费版电脑版的布局切换不改变窗口内容，只调整位置和尺寸，适合频繁进出会议的人。</p>
+            <div class="card-meta"><span class="badge">协作</span><span>快捷指令 + 布局还原</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2 id="newsTitle">九一免费版电脑版动态与使用解析</h2>
+        <p>围绕版本节奏、功能取舍与常见反馈，整理近期值得留意的内容。信息以官网说明为准，页面会随版本推进同步补充。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <article class="post">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=400&q=70" alt="九一免费版电脑版新版界面设计讨论现场" width="400" height="300" loading="lazy"></div>
+            <div>
+              <h3>9.1.12 版本：布局切换速度与内存占用优化</h3>
+              <p>本次更新重点改善了窗口布局切换的响应时间，并降低面板常驻时的内存占用。同时修正了部分高分屏下图标模糊的问题，鼠标悬停提示的显示位置更贴合实际光标。</p>
+              <div class="card-meta"><span>2026-11-18</span><span class="badge">版本</span></div>
+            </div>
+          </article>
+          <article class="post">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=70" alt="九一免费版电脑版本地数据处理与隐私设计示意" width="400" height="300" loading="lazy"></div>
+            <div>
+              <h3>为什么九一免费版电脑版坚持本地优先</h3>
+              <p>桌面工具接触的多是个人文件与工作资料，将其上传云端会带来不必要的顾虑。九一免费版电脑版把索引、记录与配置保存在本地目录，用户可随时查看与删除，这种设计也降低了断网时功能不可用的情况。</p>
+              <div class="card-meta"><span>2026-10-26</span><span class="badge">解析</span></div>
+            </div>
+          </article>
+          <article class="post">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=400&q=70" alt="用户反馈与九一免费版电脑版功能改进方向讨论" width="400" height="300" loading="lazy"></div>
+            <div>
+              <h3>从反馈到改进：窗口吸附精度的一次调整</h3>
+              <p>有用户提到双屏环境下窗口吸附偶尔偏移，开发团队在 9.1.9 版本中调整了识别逻辑，将偏移反馈转化为可配置的边距参数，同时在设置页增加了恢复默认值的入口，减少误操作。</p>
+              <div class="card-meta"><span>2026-09-30</span><span class="badge">反馈</span></div>
+            </div>
+          </article>
+        </div>
+        <div>
+          <ul class="timeline" aria-label="九一免费版电脑版发展时间线">
+            <li>
+              <span class="t-date">2019 · 起步</span>
+              <h3>第一版桌面面板发布</h3>
+              <p>最初只有文件归类与快捷启动两个模块，定位是「让桌面少一点图标」，核心原则从那时起就没有改变。</p>
+            </li>
+            <li>
+              <span class="t-date">2021 · 扩展</span>
+              <h3>窗口布局与多屏支持</h3>
+              <p>加入窗口布局能力，开始支持双屏与不同分辨率组合，逐渐成为多任务办公用户的常用入口。</p>
+            </li>
+            <li>
+              <span class="t-date">2023 · 打磨</span>
+              <h3>剪贴记录与待办模块</h3>
+              <p>把记录类需求收进同一面板，强调轻量与可导出，避免把工具做成又一个信息仓库。</p>
+            </li>
+            <li>
+              <span class="t-date">2025 · 稳定</span>
+              <h3>免费策略与本地优先</h3>
+              <p>明确核心模块长期免费开放，强化本地存储与配置迁移能力，版本更新节奏趋于平稳。</p>
+            </li>
+            <li>
+              <span class="t-date">2026 · 当前</span>
+              <h3>9.1 系列持续优化</h3>
+              <p>围绕响应速度、高分屏适配与安装体验做细节改进，九一免费版电脑版官网同步更新说明文档。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 评论 -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于九一免费版电脑版的常见问题</h2>
+        <p>整理下载与使用过程中最常被问到的几个问题，点击标题即可展开查看。若仍有疑问，可在页面下方留言，我们会按主题归档。</p>
+      </div>
+      <div class="grid grid-2" style="align-items:start;">
+        <div class="faq" id="faqList">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" aria-expanded="true">九一免费版电脑版真的免费吗？<span class="ind" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>核心模块长期免费开放，包括文件归类、窗口布局、剪贴记录与轻量待办。官网不设置强制注册门槛，安装后即可使用基础能力。页面提到的版本更新均在免费范围内。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">安装九一免费版电脑版需要什么配置？<span class="ind" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>Windows 10 及以上 64 位系统，或 macOS 12 及以上版本即可。建议预留 300 MB 以上磁盘空间用于安装与缓存。内存方面，常驻面板在 8 GB 内存的机器上运行平稳。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">文件整理功能会误删我的资料吗？<span class="ind" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>不会自动删除。整理前会展示归类预览，执行后如有调整可在工具内撤回；重复内容清理需要逐项勾选确认，默认不处理系统目录，也不触碰正在使用的文件。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">换电脑后怎么恢复之前的面板设置？<span class="ind" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>在设置页选择导出配置，会生成一个本地配置文件。在新电脑安装九一免费版电脑版后导入该文件，即可恢复模块开关、快捷指令与窗口布局，文件本身不包含你的文档内容。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">面板会不会影响系统运行速度？<span class="ind" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>面板默认在托盘运行，不常驻前台。9.1 系列针对内存占用做了优化，空闲状态下的资源消耗较低。若你更在意资源，可在设置中关闭不常用模块，或改为手动唤起模式。</p></div>
+          </div>
+        </div>
+
+        <div class="comment-box" aria-labelledby="commentTitle">
+          <h3 id="commentTitle" style="font-size:1.05rem;">使用反馈留言</h3>
+          <ul class="comment-list" id="commentList">
+            <li><span class="avatar" aria-hidden="true">林</span><div><strong>林先生</strong><br>窗口布局这个功能对我这种每天开很多表格的人太友好了，切来切去的时间省下来不少。</div></li>
+            <li><span class="avatar" aria-hidden="true">周</span><div><strong>周同学</strong><br>整理课程资料的时候用了一次，分类比我手动建文件夹快，重复的文献也挑出来了。</div></li>
+            <li><span class="avatar" aria-hidden="true">陈</span><div><strong>陈编辑</strong><br>剪贴记录是我最常用的模块，写稿时取素材不用来回翻网页，希望能继续打磨搜索。</div></li>
+          </ul>
+          <ul class="comment-list more-comments" id="moreComments">
+            <li><span class="avatar" aria-hidden="true">吴</span><div><strong>吴工</strong><br>双屏下的吸附精度比之前好多了，设置里那个边距参数挺实用，建议保持可调。</div></li>
+            <li><span class="avatar" aria-hidden="true">赵</span><div><strong>赵老师</strong><br>本地保存这点让我比较放心，教学资料不方便上传，能自己控制存储位置很重要。</div></li>
+          </ul>
+          <div class="interact" style="margin-bottom:14px;">
+            <button class="pill-btn" id="moreBtn" type="button" aria-expanded="false">展开更多留言</button>
+            <button class="pill-btn" id="reportBtn" type="button">反馈问题</button>
+          </div>
+          <form class="comment-form" id="commentForm">
+            <label for="commentInput" class="skip">留言内容</label>
+            <textarea id="commentInput" placeholder="写下你使用九一免费版电脑版的体验或建议…" required></textarea>
+            <button class="btn btn-primary" type="submit">提交留言</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" style="width:30px;height:30px;flex:0 0 30px;border-radius:8px;background:linear-gradient(135deg,#1f4e8c,#2f7fd1);display:grid;place-items:center;font-size:.8rem;">91</span>九一免费版电脑版官网</div>
+        <p style="color:#9fb6d0;">九一免费版电脑版官网，专注桌面效率与文件整理的免费工具说明站，提供电脑客户端下载指引、功能解析与使用场景参考。</p>
+        <p style="color:#9fb6d0;font-size:.84rem;">内容更新于 2026 年 12 月</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">产品概览</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#download">电脑版下载</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#news">动态与解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#download">版本说明</a></li>
+          <li><a href="#scenes">操作技巧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li><a href="#top">九一免费版电脑版官网</a></li>
+          <li><a href="#download">九一免费版电脑客户端</a></li>
+          <li><a href="#features">九一免费版电脑版功能</a></li>
+          <li><a href="#intro">九一免费版电脑版介绍</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一免费版电脑版官网 · 页面内容用于产品信息展示</span>
+      <span>桌面效率 · 本地存储 · 免费使用</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var siteNav = document.getElementById('siteNav');
+  menuToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 复制本页 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('页面链接已复制，可分享给同事'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 功能搜索与标签筛选 ---------- */
+  var featSearch = document.getElementById('featSearch');
+  var featClear = document.getElementById('featClear');
+  var featGrid = document.getElementById('featGrid');
+  var featCards = Array.prototype.slice.call(featGrid.querySelectorAll('.card'));
+  var featCount = document.getElementById('featCount');
+  var featEmpty = document.getElementById('featEmpty');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = featSearch.value.trim().toLowerCase();
+    var visible = 0;
+    featCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag.toLowerCase()) !== -1;
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.classList.toggle('hidden', !show);
+      if(show){ visible++; }
+    });
+    featCount.textContent = visible;
+    featEmpty.classList.toggle('show', visible === 0);
+  }
+  featSearch.addEventListener('input', applyFilter);
+  featClear.addEventListener('click', function(){
+    featSearch.value = '';
+    applyFilter();
+    featSearch.focus();
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 下载按钮反馈 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('[data-dl]')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已为你准备 ' + btn.getAttribute('data-dl') + ' 版安装信息，请根据页面说明完成下载');
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var baseLikes = 1268;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeNum.textContent = (baseLikes + (liked ? 1 : 0)).toLocaleString('en-US');
+    showToast(liked ? '感谢你的认可，已记录本次点赞' : '已取消点赞');
+  });
+
+  /* ---------- 收藏 ---------- */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已收藏本页，可在浏览器书签中找回' : '已取消收藏');
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享方式：复制地址栏链接，发送给需要电脑客户端的同事即可');
+  });
+
+  /* ---------- FAQ 手风琴 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var open = moreComments.classList.toggle('show');
+    moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    moreBtn.textContent = open ? '收起更多留言' : '展开更多留言';
+  });
+
+  /* ---------- 提交留言 ---------- */
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentInput.value.trim();
+    if(!val){ showToast('请先输入留言内容'); return; }
+    var li = document.createElement('li');
+    var av = document.createElement('span');
+    av.className = 'avatar';
+    av.setAttribute('aria-hidden','true');
+    av.textContent = '访';
+    var div = document.createElement('div');
+    var strong = document.createElement('strong');
+    strong.textContent = '访客';
+    div.appendChild(strong);
+    div.appendChild(document.createElement('br'));
+    div.appendChild(document.createTextNode(val));
+    li.appendChild(av);
+    li.appendChild(div);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已提交，感谢你的反馈');
+  });
+
+  /* ---------- 举报/反馈弹窗 ---------- */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var msg = '请通过页面底部留言描述你遇到的问题，注明系统版本与操作步骤，便于定位。';
+    if(window.confirm('提交问题反馈\n\n' + msg + '\n\n点击「确定」表示已知晓。')){
+      showToast('反馈入口已记录，请在上方留言框补充细节');
+      commentInput.focus();
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
